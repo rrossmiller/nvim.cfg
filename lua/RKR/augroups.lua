@@ -120,19 +120,3 @@ vim.api.nvim_create_autocmd({ "BufEnter" }, {
   end,
 })
 
--- file explorer snacks
-vim.api.nvim_create_autocmd("ColorScheme", {
-  callback = function()
-    local git_hls = {
-      SnacksPickerGitStatusAdded = { fg = "#a6e3a1" }, -- or { link = "DiffAdd" }
-      SnacksPickerGitStatusModified = { fg = "#f9e2af" }, -- or { link = "DiffChange" }
-      SnacksPickerGitStatusDeleted = { fg = "#f38ba8" }, -- or { link = "DiffDelete" }
-      SnacksPickerGitStatusUntracked = { fg = "#89b4fa" }, -- or { link = "Special" }
-      SnacksPickerGitStatusIgnored = { link = "Comment" },
-    }
-
-    for group, opts in pairs(git_hls) do
-      vim.api.nvim_set_hl(0, group, opts)
-    end
-  end,
-})
