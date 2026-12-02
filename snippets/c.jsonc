@@ -13,5 +13,11 @@
             "\tprintf(\"Hello, world!\\n\");",
             "}"
         ]
+    },
+    "include": {
+        "prefix": "include",
+        "body": [
+            "#include "
+        ]
     }
 }
